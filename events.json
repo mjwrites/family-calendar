@@ -1,16 +1,5 @@
 [
   {
-    "title": "Ellie appt",
-    "calendarId": "boys",
-    "calendarName": "Boys",
-    "color": "#f57c00",
-    "textColor": "#ffffff",
-    "start": "2026-12-07T17:00:00-08:00",
-    "end": "2026-12-07T18:00:00-08:00",
-    "allDay": false,
-    "location": ""
-  },
-  {
     "title": "Mango Grooming",
     "calendarId": "boys",
     "calendarName": "Boys",
@@ -106,6 +95,28 @@
     "textColor": "#ffffff",
     "start": "2026-12-19T07:30:00-08:00",
     "end": "2026-12-19T08:00:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "Anna self care time",
+    "calendarId": "anna",
+    "calendarName": "Anna",
+    "color": "#ab47bc",
+    "textColor": "#ffffff",
+    "start": "2026-12-19T11:00:00-08:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "\ud83e\udd52 helping with tournament",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2026-12-19T15:00:00-08:00",
+    "end": "2026-12-19T18:00:00-08:00",
     "allDay": false,
     "location": ""
   }
