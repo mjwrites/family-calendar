@@ -1,16 +1,5 @@
 [
   {
-    "title": "\ud83e\udd52",
-    "calendarId": "mj",
-    "calendarName": "MJ",
-    "color": "#00897b",
-    "textColor": "#ffffff",
-    "start": "2026-12-22T12:00:00-08:00",
-    "end": "2026-12-22T15:00:00-08:00",
-    "allDay": false,
-    "location": ""
-  },
-  {
     "title": "Water plants",
     "calendarId": "anna_mj",
     "calendarName": "Anna & MJ",
