@@ -77,6 +77,17 @@
     "location": ""
   },
   {
+    "title": "\ud83e\udd52",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2027-01-07T19:00:00-08:00",
+    "end": "2027-01-07T21:00:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
     "title": "Therapy",
     "calendarId": "mj",
     "calendarName": "MJ",
@@ -115,8 +126,30 @@
     "calendarName": "MJ",
     "color": "#00897b",
     "textColor": "#ffffff",
+    "start": "2027-01-10T09:15:00-08:00",
+    "end": "2027-01-10T09:45:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "Pick up poos",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
     "start": "2027-01-10T10:00:00-08:00",
     "end": "2027-01-10T10:30:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "\ud83e\udd52",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2027-01-10T10:00:00-08:00",
+    "end": "2027-01-10T12:00:00-08:00",
     "allDay": false,
     "location": ""
   },
