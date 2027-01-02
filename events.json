@@ -110,17 +110,6 @@
     "location": ""
   },
   {
-    "title": "\ud83e\udd52",
-    "calendarId": "mj",
-    "calendarName": "MJ",
-    "color": "#00897b",
-    "textColor": "#ffffff",
-    "start": "2027-01-10T10:00:00-08:00",
-    "end": "2027-01-10T12:00:00-08:00",
-    "allDay": false,
-    "location": ""
-  },
-  {
     "title": "Pick up poos",
     "calendarId": "mj",
     "calendarName": "MJ",
@@ -128,6 +117,17 @@
     "textColor": "#ffffff",
     "start": "2027-01-10T10:00:00-08:00",
     "end": "2027-01-10T10:30:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "\ud83e\udd52",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2027-01-10T10:00:00-08:00",
+    "end": "2027-01-10T12:00:00-08:00",
     "allDay": false,
     "location": ""
   },
@@ -174,5 +174,27 @@
     "end": "2027-01-14T21:00:00-08:00",
     "allDay": false,
     "location": ""
+  },
+  {
+    "title": "Pt",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2027-01-15T11:00:00-08:00",
+    "end": "2027-01-15T12:00:00-08:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "Dentist",
+    "calendarId": "mj",
+    "calendarName": "MJ",
+    "color": "#00897b",
+    "textColor": "#ffffff",
+    "start": "2027-01-15T13:30:00-08:00",
+    "end": "2027-01-15T14:00:00-08:00",
+    "allDay": false,
+    "location": "Kendall Dental\\, 4400 California Ave SW\\, Seattle\\, WA 98116\\, USA"
   }
 ]
